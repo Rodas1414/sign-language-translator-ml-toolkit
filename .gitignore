@@ -1,0 +1,8 @@
+*.h5
+.vscode
+notebooks/
+tensorflow_env/
+.h5
+.ipynb_checkpoints/
+Test/*
+Train/*
